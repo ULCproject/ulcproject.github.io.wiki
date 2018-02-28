@@ -5,3 +5,5 @@
 * The holders of ULT tokens will be able to claim coins on the ULC network after it is deployed at a 1:1 ratio.
 * The holders of ULT tokens will be able to vote on the licensing of the ULC software once the project is complete.
 * Other projects which use the ULC software and want to gain an immediate community of users can airdrop tokens for their project to ULT token holders.
+
+See [Unblocked Ledger Coin (ULC)](https://github.com/ULCproject/ulcproject.github.io/wiki/Unblocked-Ledger-Coin-%28ULC%29).
