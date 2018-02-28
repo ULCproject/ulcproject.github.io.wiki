@@ -1,1 +1,1 @@
-Welcome to the ulcproject.github.io wiki!
+Welcome to the Unblocked Ledger Project wiki!
