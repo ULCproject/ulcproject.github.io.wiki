@@ -2,7 +2,7 @@
 * The tokens are distributed as bounties to help create and launch the Unblocked Ledger Coin (ULC) peer-to-peer network software.
 * The ULT tokens are initially valued at $0.10 per ULT. Every month the value of ULT is increased by $0.02. Bounties are awarded based on this price schedule.
 * Once the ULC software is developed and deployed, the excess ULT tokens in the ERC-20 contract not already distributed are burned.
-* The holders of ULT tokens will be able to claim coins on the ULC network after it is deployed at a 1:1 ratio.
+* The holders of ULT tokens will be able to obtain coins on the ULC network after it is deployed at a 1:1 ratio. The ULT tokens are not lost when ULC is obtained.
 * The holders of ULT tokens will be able to vote on the licensing of the ULC software once the project is complete.
 * Other projects which use the ULC software and want to gain an immediate community of users can airdrop tokens for their project to ULT token holders.
 
