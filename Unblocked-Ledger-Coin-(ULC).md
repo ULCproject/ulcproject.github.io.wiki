@@ -1,10 +1,10 @@
 * When the ULC software is released, the ULC peer-to-peer network is created.
 * The coins on the ULC network serve the function of a cryptocurrency. They also provide the utility of User Activated Software Forks (UASF).
-* The holders of ULT tokens will be able to claim ULC as mentioned earlier.
+* The holders of ULT tokens will be able to obtain an equivalent amount of ULC once the network is started.
 * The nodes in the ULC network are given a fixed amount of ULC on a daily basis.
 * A fixed amount of ULC is also given to a maintenance fund on a daily basis.
 * There is a 0.01% transaction fee on transactions. The transaction fees are burned. This amounts a fee of $0.01 for a $100 transaction. The purpose of the the transaction fees is to reduce the reduce the coin supply to benefit all users and not just the miners. The transaction fee rate can be adjusted by the community via UASF.
 * The amount given to nodes, the amount given to the maintenance fund and the transaction fee are parameters that can be changed by the community via UASF every 3 months. 
-* UASF outcome is determined by amount sent to the option addresses. The amounts sent to UASF addresses are burned after the software fork.
-* The total supply of ULC will remain close to the initial amount of claimed ULT, but can gradually fluctuate based on what the community chooses for the miner rewards and transaction fees.
+* UASF outcome is determined by amount sent to the option addresses. The amounts sent to option addresses are burned after the software fork is activated.
+* The total supply of ULC will remain close to the initial amount of ULT, but can gradually fluctuate based on what the community chooses for the miner rewards and transaction fees.
 * Other projects which use the ULC software and want to gain an immediate community of users can airdrop tokens for their project to ULC holders.
