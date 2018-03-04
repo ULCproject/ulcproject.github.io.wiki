@@ -8,3 +8,5 @@
 * UASF outcome is determined by amount sent to the option addresses. The amounts sent to option addresses are burned after the software fork is activated.
 * The total supply of ULC will remain close to the initial amount of ULT, but can gradually fluctuate based on what the community chooses for the miner rewards and transaction fees.
 * Other projects which use the ULC software and want to gain an immediate community of users can airdrop tokens for their project to ULC holders.
+
+See [Unblocked Ledger Token (ULT)](https://github.com/ULCproject/ulcproject.github.io/wiki/Unblocked-Ledger-Token-%28ULT%29).
