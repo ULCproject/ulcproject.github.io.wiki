@@ -1,4 +1,4 @@
-* A max supply of 1,000,000,000 ULT tokens are created in an ERC-20 contract.
+* A max supply of 1,000,000,000 (one billion) ULT tokens are created in an ERC-20 contract.
 * The tokens are distributed as bounties to help create and launch the Unblocked Ledger Coin (ULC) peer-to-peer network software.
 * The founders are reimbursed with ULT for past efforts and expenses incurred due to the project.
 * The ULT tokens are initially valued at $0.10 per ULT. Every month the value of ULT is increased by $0.02. Bounties are awarded based on this price schedule.
