@@ -6,7 +6,7 @@
 * There is a 0.01% transaction fee on transactions. The transaction fees are burned. This amounts to a fee of $0.01 for a $100 transaction. The purpose of the the transaction fees is to reduce the coin supply to benefit all users and not just the miners. The transaction fee rate can be adjusted by the community via UASF.
 * The amount given to nodes, the amount given to the maintenance fund and the transaction fee are parameters that can be changed by the community via UASF every 3 months. 
 * UASF outcome is determined by amount sent to the option addresses. The amounts sent to option addresses are burned after the software fork is activated.
-* The total supply of ULC will remain close to the initial amount of ULT, but can gradually fluctuate based on what the community chooses for the miner rewards and transaction fees.
+* The total supply of ULC will initially be close to the ULT supply when the excess ULT is burned. The ULC supply can gradually fluctuate based on what the community chooses for the miner rewards and transaction fees.
 * Other projects which use the ULC software and want to gain an immediate community of users can airdrop tokens for their project to ULC holders.
 
 See [Unblocked Ledger Token (ULT)](https://github.com/ULCproject/ulcproject.github.io/wiki/Unblocked-Ledger-Token-%28ULT%29).
