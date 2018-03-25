@@ -9,6 +9,6 @@
 * The ULC software will be released under a [Creative Commons BY-NC-SA](https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode) license.
 * Non-commercial projects which use the ULC software and want to gain an immediate community of users can airdrop tokens for their project to ULT token holders.
 * Commercial projects which want to use the ULC software can obtain a commercial license by burning a percentage of ULT tokens through the ULT smart contract.
-* After 10 years from initial release, the ULC software will be licensed under a [Creative Commons BY](https://creativecommons.org/licenses/by/4.0/legalcode) license. The ULT in circulation will be converted to ULC at a 1:1 ratio and the ULT smart contract will be frozen.
+* After 10 years from initial release, the ULC software will be licensed under a [Creative Commons BY](https://creativecommons.org/licenses/by/4.0/legalcode) license. The ULT in circulation will be converted to ULC at a 1 ULC per 10 ULT ratio and the ULT smart contract will be frozen.
 
 See [Unblocked Ledger Coin (ULC)](https://github.com/ULCproject/ulcproject.github.io/wiki/Unblocked-Ledger-Coin-%28ULC%29).
