@@ -6,7 +6,8 @@
 * Once the ULC software is developed and deployed, the excess ULT tokens in the ERC-20 contract not already distributed are burned. The maintenance fund from ULC will be used to provide future support for ULC and ULT.
 * The holders of ULT tokens will be able to obtain coins on the ULC network after it is deployed at a 1:1 ratio. The ULT tokens are not lost when ULC is obtained.
 * A maximum of 10,000,000 ULT will be given freely as part of airdrops to members of cryptocurrency communities.
-* The holders of ULT tokens will be able to set the licensing of the ULC software once the project is complete.
-* Other projects which use the ULC software and want to gain an immediate community of users can airdrop tokens for their project to ULT token holders.
+* The ULC software will be released under a [Creative Commons BY-NC-SA](https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode) license.
+* Non-commercial projects which use the ULC software and want to gain an immediate community of users can airdrop tokens for their project to ULT token holders.
+* Commercial projects which want to use the ULC software can obtain a commercial license by burning a percentage of ULT tokens through the ULT smart contract.
 
 See [Unblocked Ledger Coin (ULC)](https://github.com/ULCproject/ulcproject.github.io/wiki/Unblocked-Ledger-Coin-%28ULC%29).
