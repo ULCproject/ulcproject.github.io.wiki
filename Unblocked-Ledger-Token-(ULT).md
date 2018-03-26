@@ -1,5 +1,5 @@
 * A max supply of 1,000,000,000 (one billion) ULT tokens are created in an ERC-20 contract.
-* The tokens are distributed as bounties to help create and launch the Unblocked Ledger Coin (ULC) peer-to-peer network software.
+* The tokens are only distributed as bounties to help create and launch the Unblocked Ledger Coin (ULC) peer-to-peer network software. Tokens are not sold.
 * The ULT tokens are initially valued at $0.10 per ULT. Every month the value of ULT is increased by $0.02. Bounties are awarded based on this price schedule.
 * The early contributors to the project are reimbursed with ULT for past efforts and expenses incurred due to the project. The total amount to be [reimbursed is announced](https://github.com/ULCproject/ulcproject.github.io/wiki/Reimbursements) at the start of the project. The reimbursement is done with a limit of 2% per month. After the project is completed any amount remaining is reimbursed at once.
 * A monthly report is published on the website of how many ULT were distributed that month.
