@@ -1,6 +1,6 @@
 * Q2 2018
-** Month Distributed Total
-** Apr 472,500 472,500
+  - Month Distributed Total
+  - Apr 472,500 472,500
 
 * Estimated
 ** May 1,000,000 1,500,000
