@@ -20,4 +20,4 @@ The first number after the month is how much ULT was distributed that month. The
   - Jan 3,000,000 23,000,000
   - Feb 4,000,000 27,000,000 (1M airdrop)
   - Mar 9,000,000 36,000,000 (6M reimbursement)
-* ULT distribution stops; future development support by ULC maintenance fund
+* ULT distribution stops; future development supported by ULC maintenance fund
