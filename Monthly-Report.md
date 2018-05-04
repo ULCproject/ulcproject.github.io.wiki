@@ -1,5 +1,8 @@
+Month Report for ULT token distribution.
+
+The first number after the month is how much ULT was distributed that month. The second number is the total ULT in distribution.
+
 * Q2 2018
-  - Month Distributed Total
   - Apr 472,500 472,500
 
 * Estimated
