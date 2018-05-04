@@ -6,6 +6,6 @@
 
 ---
 
-**Transparency**
+**Circulating Supply**
 * [[ULT Contract]]
 * [[Monthly Report]]
