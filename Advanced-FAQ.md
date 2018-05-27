@@ -19,3 +19,15 @@
 * Is the ULC project open source?
   - Not during development. Once the project is completed, the source code will be made available under a Creative Commons BY-NC-SA license with a restriction on commercial use. After 10 year, it will be available under a Creative Commons BY license with no restrictions. Anyone interested in reviewing the code during development, may do so with a NDA which expires after the code is released.
 
+* What is Proof-of-Quorum?
+  - Proof-of-Quorum is a type of consensus algorithm which provides a provable receipt for every accepted transaction. It is more energy efficient than POW and does not require staking coins like POS.
+
+* What is sharding?
+  - The network of nodes is divided into groups called shards and different transactions are processed by different shards. This allows multiple transactions to be processed in parallel up to the number of shards. 
+
+* What is state sharding?
+  - The state data stored by the network is distributed among the shards so that each node in the network does not need to store the complete state. 
+
+* Why does ULC not use a blockchain?
+  - Grouping transactions into blocks has many inherent disadvantages. Processing each transaction individually provides the highest possible throughput and lowest latency.
+
