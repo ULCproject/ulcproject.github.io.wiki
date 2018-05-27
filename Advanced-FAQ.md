@@ -1,0 +1,21 @@
+* What is the purpose of the ULC Project?
+  - The ULC Project aims to build and showcase a linearly scalable, self-governing, truly decentralized payment network with it’s own coin called ULC. The software built to showcase this payment network provides a platform that can be reused to build other networks for enterprise or public use.
+
+* Does this project have a token?
+  - Yes, we are distributing an ERC-20 token on the Ethereum network called Unblocked Ledger Token (ULT). The token can later be transferred to the network developed by this project.
+
+* What is the difference between ULT and ULC?
+  - ULT are ERC-20 tokens on the Ethereum blockchain, while ULC are coins on the peer-to-peer network created by this project. Once the software for this project is complete and the main net launched, ULT can be transferred to the network and become ULC.
+
+* Why is there no ICO?
+  - Instead of selling our tokens for other tokens (like Bitcoin or Ethereum) and using that to pay the developers, we are directly giving our tokens as gratuity to developers for helping to create the ULC software. We are also giving our tokens for completing bounties or providing other services to the project. The tokens will gain value based on the efforts of those who contributed to the project and the contributors will be the first to realize the gains of their efforts. This better aligns the incentives to ensure the project being successfully completed.
+
+* How can I obtain tokens?
+  - There are several ways. If you are a developer you should fill out the Join form and request to join the development team and earn tokens that way. We also post bounties from time to time and you can earn tokens by completing them. We will have a faucet in the future, so signup to be notified about it. You can contact the developers and buy tokens directly from them. You can also check your favorite exchange to see if they have chosen to list our token.
+
+* Is this project similar to EOS?
+  - In some way it is similar to EOS since we are both building platform software and are distributing a token that can later be transferred to the network developed by the project. However, our network is technically very different in many ways. One key difference is our goal to be maximally decentralized with many nodes able to join the network and low resource requirements for the nodes.
+
+* Is the ULC project open source?
+  - Not during development. Once the project is completed, the source code will be made available under a Creative Commons BY-NC-SA license with a restriction on commercial use. After 10 year, it will be available under a Creative Commons BY license with no restrictions. Anyone interested in reviewing the code during development, may do so with a NDA which expires after the code is released.
+
