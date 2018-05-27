@@ -29,5 +29,8 @@
   - The state data stored by the network is distributed among the shards so that each node in the network does not need to store the complete state. 
 
 * Why does ULC not use a blockchain?
-  - Grouping transactions into blocks has many inherent disadvantages. Processing each transaction individually provides the highest possible throughput and lowest latency.
+  - Grouping transactions into blocks has many inherent disadvantages. Processing each transaction individually provides the highest possible throughput and lowest latency. These disadvantages include:
+  - Throughput limit. The transaction throughput rate becomes limited by the average time between blocks and the maximum allowed size of the block. Adding more computers to the network does not help to increase the throughput; rather it has the negative effect of increasing the network bandwidth consumed by each transaction.
+  - Node Bias. A single node (the one which produces the block) gets to decide which transactions will be in the block. That node can be biased and choose not to include some transactions or even create blocks with no transactions other than it’s own.
+  - Transaction order. The transactions in a block are not necessarily in the order in which they were received by the network. Also older transactions may still be pending while newer transactions are processed. Some applications such as exchanges or games, require transactions to be processed in the order they were received.
 
