@@ -17,7 +17,7 @@
   - In some way it is similar to EOS since we are both building platform software and are distributing a token that can later be transferred to the network developed by the project. However, our network is technically very different in many ways. One key difference is our goal to be maximally decentralized with many nodes able to join the network and low resource requirements for the nodes.
 
 * Is the ULC project open source?
-  - Not during development. Once the project is completed, the source code will be made available under a Creative Commons BY-NC-SA license with a restriction on commercial use. After 10 year, it will be available under a Creative Commons BY license with no restrictions. Anyone interested in reviewing the code during development, may do so with a NDA which expires after the code is released.
+  - Not during development. Once the project is completed, the source code will be made available under a Creative Commons BY-NC-SA license with a restriction on commercial use. After 10 years, it will be available under a Creative Commons BY license with no restrictions. Anyone interested in reviewing the code during development, may do so with a NDA which expires after the code is released.
 
 * What is Proof-of-Quorum?
   - Proof-of-Quorum is a type of consensus algorithm which provides a provable receipt for every accepted transaction. It is more energy efficient than POW and does not require staking coins like POS.
