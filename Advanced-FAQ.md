@@ -1,5 +1,5 @@
 * What is the purpose of the ULC Project?
-  - The ULC Project aims to build and showcase a linearly scalable, self-governing, truly decentralized payment network with it’s own coin called ULC. The software built to showcase this payment network provides a platform that can be reused to build other networks for enterprise or public use.
+  - The ULC Project aims to build and showcase a linearly scalable, self-governing, truly decentralized payment network with its own coin called ULC. The software built to showcase this payment network provides a platform that can be reused to build other networks for enterprise or public use.
 
 * Does this project have a token?
   - Yes, we are distributing an ERC-20 token on the Ethereum network called Unblocked Ledger Token (ULT). The token can later be transferred to the network developed by this project.
@@ -31,6 +31,6 @@
 * Why does ULC not use a blockchain?
   - Grouping transactions into blocks has many inherent disadvantages. Processing each transaction individually provides the highest possible throughput and lowest latency. The disadvantages of blockchains include:
   - Throughput limit. The transaction throughput rate becomes limited by the average time between blocks and the maximum allowed size of the block. Adding more computers to the network does not help to increase the throughput; rather it has the negative effect of increasing the network bandwidth consumed by each transaction.
-  - Node Bias. A single node (the one which produces the block) gets to decide which transactions will be in the block. That node can be biased and choose not to include some transactions or even create blocks with no transactions other than it’s own.
+  - Node Bias. A single node (the one which produces the block) gets to decide which transactions will be in the block. That node can be biased and choose not to include some transactions or even create blocks with no transactions other than its own.
   - Transaction order. The transactions in a block are not necessarily in the order in which they were received by the network. Also older transactions may still be pending while newer transactions are processed. Some applications such as exchanges or games, require transactions to be processed in the order they were received.
 
