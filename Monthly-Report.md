@@ -4,9 +4,8 @@ The first number after the month is how much ULT was distributed that month. The
 
 * Q2 2018
   - Apr 472,500 472,500
-
+  - May 646,051.2 1,118,551.2
 * Estimated
-  - May 1,000,000 1,500,000
   - Jun 2,000,000 3,500,000
 * Q3 2018
   - Jul 2,500,000 6,000,000
