@@ -9,4 +9,4 @@
 
 **Circulating Supply**
 * [[ULT Contract]]
-* [[Monthly Report]]
+* [[Distribution Report]]
