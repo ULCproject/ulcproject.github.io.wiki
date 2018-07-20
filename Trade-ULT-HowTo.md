@@ -5,6 +5,8 @@
     1. Be sure to save you pass phrase in a safe place.
     1. Select a password. Even if you forget this password, you can recover using the pass phrase.
 1. Add Ethereum (ETH) to your MetaMask wallet.
+    1. From the drop down menu, select "Show QR Code" and scan the code with your mobile wallet.
+    1. Or copy the address to the clipboard. Paste the address in the "Send to" field of the exchange or wallet.
 1. Convert ETH to ULT.
     1. Visit the [bancor.network](https://www.bancor.network/) website.
     1. Set "Receive" to ULT or whatever you want to buy.
