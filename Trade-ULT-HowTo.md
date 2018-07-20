@@ -1,9 +1,9 @@
 1. Install the MetaMask wallet.
-  1. Visit the MetaMask.io website.
-  1. Click the appropriate link to install the wallet based on what browser you are using.
-  1. Accept the terms and warnings.
-  1. Be sure to save you pass phrase in a safe place.
-  1. Select a password. Even if you forget this password, you can recover using the pass phrase.
+    1. Visit the MetaMask.io website.
+    1. Click the appropriate link to install the wallet based on what browser you are using.
+    1. Accept the terms and warnings.
+    1. Be sure to save you pass phrase in a safe place.
+    1. Select a password. Even if you forget this password, you can recover using the pass phrase.
 1. Add Ethereum (ETH) to your MetaMask wallet.
 1. Convert ETH to ULT.
   1. Visit the bancor.network website.
