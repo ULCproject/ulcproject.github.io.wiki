@@ -6,11 +6,11 @@
     1. Select a password. Even if you forget this password, you can recover using the pass phrase.
 1. Add Ethereum (ETH) to your MetaMask wallet.
 1. Convert ETH to ULT.
-  1. Visit the bancor.network website.
-  1. Set "Receive" to ULT or whatever you want to buy.
-  1. Set "Pay with" to ETH, DAI or whatever you want to sell.
-  1. Set either the amount you want to send or the amount you want to receive.
-  1. Click the "Convert" button, verify the amounts and accept the conversion.
-  1. Click the MetaMask wallet icon (in the top right area of the browser window).
-  1. Click the "Submit" button in MetaMask.
+    1. Visit the bancor.network website.
+    1. Set "Receive" to ULT or whatever you want to buy.
+    1. Set "Pay with" to ETH, DAI or whatever you want to sell.
+    1. Set either the amount you want to send or the amount you want to receive.
+    1. Click the "Convert" button, verify the amounts and accept the conversion.
+    1. Click the MetaMask wallet icon (in the top right area of the browser window).
+    1. Click the "Submit" button in MetaMask.
 
