@@ -4,6 +4,7 @@
     1. Accept the terms and warnings.
     1. Be sure to save you pass phrase in a safe place.
     1. Select a password. Even if you forget this password, you can recover using the pass phrase.
+    1. Watch this [video for a detailed tutorial](https://www.youtube.com/watch?v=nM5CkYfFsvA).
 1. Add Ethereum (ETH) to your MetaMask wallet.
     1. From the drop down menu, select "Show QR Code" and scan the code with your mobile wallet.
     1. Or copy the address to the clipboard. Paste the address in the "Send to" field of the exchange or wallet.
