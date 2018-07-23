@@ -5,7 +5,7 @@
     1. Be sure to save you pass phrase in a safe place.
     1. Select a password. Even if you forget this password, you can recover using the pass phrase.
     1. Watch this [video for a detailed tutorial](https://www.youtube.com/watch?v=nM5CkYfFsvA).
-1. Add Ethereum (ETH) to your MetaMask wallet.
+1. Add Ethereum (ETH) to your MetaMask wallet. Even if you are going to buy with another token, you still need a little ETH in the MetaMask wallet to cover the network fees (about $5 USD worth of ETH should be sufficient to cover the fees).
     1. From the drop down menu, select "Show QR Code" and scan the code with your mobile wallet.
     1. Or copy the address to the clipboard. Paste the address in the "Send to" field of the exchange or wallet.
 1. Convert ETH to ULT.
