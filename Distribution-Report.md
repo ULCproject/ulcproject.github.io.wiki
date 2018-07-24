@@ -1,4 +1,4 @@
-Month Report for ULT token distribution.
+Monthly Report for ULT token distribution.
 
 The first number after the month is how much ULT was distributed that month. The second number is the total ULT in circulation.
 
