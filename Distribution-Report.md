@@ -23,6 +23,6 @@ Estimated
   - Dec 3,000,000 20,000,000
 * Q1 2019
   - Jan 3,000,000 23,000,000
-  - Feb 4,000,000 27,000,000 (1M airdrop)
-  - Mar 9,000,000 36,000,000 (6M reimbursement)
+  - Feb 13,000,000 36,000,000 (10M airdrop)
+  - Mar 9,000,000 42,000,000 (6M reimbursement)
 * ULT distribution stops; future development supported by ULC maintenance fund
