@@ -1,13 +1,13 @@
 **Distribution Model**
-* [[Unblocked Ledger Token (ULT)]]
-* [[Unblocked Ledger Coin (ULC)]]
-* [[ULT to ULC]]
+* [[Shardus Token]]
+* [[Liberdus Coin]]
+* [[SHRD to LBRD]]
 * [[Reimbursements]]
 * [[Advanced FAQ]]
 
 ---
 
 **Circulating Supply**
-* [[ULT Contract]]
+* [[SHRD Contract]]
 * [[Distribution Report]]
-* [[Trade ULT]]
+* [[Trade SHRD]]
